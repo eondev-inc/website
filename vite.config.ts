@@ -5,8 +5,10 @@ import path from 'path'
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '')
 
-  // Vercel sirve desde la raíz; el resto de producción (GitHub Pages) usa /website/
-  const base = mode === 'production' && !process.env.VERCEL ? '/website/' : '/'
+  // Solo el build de GitHub Actions (GitHub Pages) usa /website/; Vercel y los builds
+  // locales/servidor propio (p. ej. website.eondev.cl) sirven desde la raíz.
+  const base =
+    mode === 'production' && process.env.GITHUB_ACTIONS && !process.env.VERCEL ? '/website/' : '/'
 
   return {
     base,
