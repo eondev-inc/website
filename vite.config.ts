@@ -22,6 +22,8 @@ export default defineConfig(({ mode }) => {
         env.VITE_API_BASE_URL || 'https://techcrunch.com/wp-json/wp/v2'
       ),
       'process.env.VITE_CONTACT_EMAIL': JSON.stringify(env.VITE_CONTACT_EMAIL || '')
-    }
+    },
+    server: { allowedHosts: ['website.eondev.cl'] },
+    preview: { allowedHosts: ['website.eondev.cl'] }
   }
 })
