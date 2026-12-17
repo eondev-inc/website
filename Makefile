@@ -145,10 +145,10 @@ docker-clean: ## Elimina contenedores, imágenes y volúmenes de este stack
 docker-prod-build: ## Construye la imagen de producción (Dockerfile multi-stage → nginx)
 	docker build -f Dockerfile -t website-prod:latest .
 
-docker-prod-up: ## Levanta la imagen de producción en http://localhost:8081/website/
+docker-prod-up: ## Levanta la imagen de producción en http://localhost:8081/
 	docker rm -f website-prod >/dev/null 2>&1 || true
-	docker run -d --name website-prod -p 8081:80 website-prod:latest
-	@echo "→ http://localhost:8081/website/"
+	docker run -d --name website-prod -p 8081:8080 website-prod:latest
+	@echo "→ http://localhost:8081/"
 
 docker-prod-down: ## Detiene y elimina el contenedor de producción
 	docker rm -f website-prod >/dev/null 2>&1 || true

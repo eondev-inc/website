@@ -173,7 +173,7 @@ make docker-up          # Levanta el stack de desarrollo (http://localhost:8080)
 make docker-logs        # Logs del stack
 make docker-down        # Detiene el stack y resetea el volumen node_modules
 make docker-prod-build  # Construye la imagen de producción (nginx)
-make docker-prod-up     # Levanta la imagen de producción (http://localhost:8081/website/)
+make docker-prod-up     # Levanta la imagen de producción (http://localhost:8081/)
 ```
 
 ### Vía npm
