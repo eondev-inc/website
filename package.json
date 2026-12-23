@@ -32,7 +32,7 @@
     "dompurify": "^3.5.1",
     "flowbite": "^4.0.1",
     "html-entities": "^2.5.3",
-    "sweetalert2": "^11.7.2",
+    "sweetalert2": "^11.26.28",
     "vee-validate": "^4.7.4",
     "vue": "^3.5.44",
     "vue-i18n": "^11.5.2",
